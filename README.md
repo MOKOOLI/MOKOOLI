@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center">\n\n<img src="assets/profile-banner.svg" alt="MOKOOLI — AI, Data, Science, Product Building" width="100%" />
 
 # Mohsen Koolivand
 
