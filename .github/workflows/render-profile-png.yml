@@ -36,6 +36,7 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
+          import re
           import cairosvg
 
           assets = Path("assets")
@@ -44,8 +45,12 @@ jobs:
               raise SystemExit("No SVG artwork found under assets/")
 
           for source in sources:
+              # A few legacy SVG text labels contain bare ampersands.
+              # Escape those XML characters before rasterizing.
+              svg = source.read_text(encoding="utf-8")
+              svg = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)", "&amp;", svg)
               target = source.with_suffix(".png")
-              cairosvg.svg2png(url=str(source), write_to=str(target), scale=1)
+              cairosvg.svg2png(bytestring=svg.encode("utf-8"), write_to=str(target), scale=1)
               print(f"Rendered {source} -> {target}")
           PY
 
@@ -53,7 +58,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/**/*.png assets/*.png
+          git add -f assets/
+          git add -f assets/**/*.png assets/*.png 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "PNG artwork is already up to date."
           else
