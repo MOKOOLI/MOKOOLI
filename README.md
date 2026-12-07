@@ -38,13 +38,15 @@ I use **AI-assisted engineering** to accelerate software development, while conc
 
 ## Explore the product portfolio
 
-A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations.
+A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations. Each cover below is original portfolio artwork representing the product direction (not a screenshot of the live application).
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🌍 Global Health Atlas
+
+<img src="assets/covers/global-health.svg" width="100%" alt="Global Health Atlas portfolio artwork" />
 
 **Global health intelligence**
 
@@ -58,6 +60,8 @@ Python / TypeScript · Data intelligence · Health technology
 <td width="50%" valign="top">
 
 ### 🧬 BioAIFlow
+
+<img src="assets/covers/bioaiflow.svg" width="100%" alt="BioAIFlow portfolio artwork" />
 
 **AI-enabled scientific research**
 
@@ -74,6 +78,8 @@ Python / TypeScript · Bioinformatics · AI
 
 ### 🧫 PCELL
 
+<img src="assets/covers/pcell.svg" width="100%" alt="PCELL portfolio artwork" />
+
 **Cell therapy intelligence**
 
 A global intelligence direction covering cell therapy modalities and their surrounding research and clinical landscape — including CAR-T, TCR-T, NK, MSC, iPSC, and HSC.
@@ -86,6 +92,8 @@ Cell therapy · Clinical intelligence · TypeScript
 <td width="50%" valign="top">
 
 ### ⚡ BizFlow AI
+
+<img src="assets/covers/bizflow.svg" width="100%" alt="BizFlow AI portfolio artwork" />
 
 **Revenue recovery & retention**
 
@@ -102,6 +110,8 @@ Business automation · AI workflows · Analytics
 
 ### 🧭 Dev Workflow Agent
 
+<img src="assets/covers/dev-workflow.svg" width="100%" alt="Dev Workflow Agent portfolio artwork" />
+
 **Developer AI discovery & workflows**
 
 A developer-focused project combining CI/deployment failure investigation with a curated discovery layer for AI coding assistants, tools, and practical workflows.
@@ -114,6 +124,8 @@ Python · MCP · GitHub Actions · Developer tools
 <td width="50%" valign="top">
 
 ### 🛡️ URLSentinel
+
+<img src="assets/covers/urlsentinel.svg" width="100%" alt="URLSentinel portfolio artwork" />
 
 **Security operations R&D**
 
