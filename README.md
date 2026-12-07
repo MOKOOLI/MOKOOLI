@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="MOKOOLI — AI, Data, Science, Product Building" width="100%" />
+<img src="./assets/profile-banner.png" alt="MOKOOLI — AI, Data, Science, Product Building" width="100%" />
 
 # Mohsen Koolivand
 
@@ -46,7 +46,7 @@ A selection of products and active builds across health intelligence, scientific
 
 ### 🌍 Global Health Atlas
 
-<img src="./assets/covers/global-health.svg" width="100%" alt="Global Health Atlas portfolio artwork" />
+<img src="./assets/covers/global-health.png" width="100%" alt="Global Health Atlas portfolio artwork" />
 
 **Global health intelligence**
 
@@ -61,7 +61,7 @@ Python / TypeScript · Data intelligence · Health technology
 
 ### 🧬 BioAIFlow
 
-<img src="./assets/covers/bioaiflow.svg" width="100%" alt="BioAIFlow portfolio artwork" />
+<img src="./assets/covers/bioaiflow.png" width="100%" alt="BioAIFlow portfolio artwork" />
 
 **AI-enabled scientific research**
 
@@ -78,7 +78,7 @@ Python / TypeScript · Bioinformatics · AI
 
 ### 🧫 PCELL
 
-<img src="./assets/covers/pcell.svg" width="100%" alt="PCELL portfolio artwork" />
+<img src="./assets/covers/pcell.png" width="100%" alt="PCELL portfolio artwork" />
 
 **Cell therapy intelligence**
 
@@ -93,7 +93,7 @@ Cell therapy · Clinical intelligence · TypeScript
 
 ### ⚡ BizFlow AI
 
-<img src="./assets/covers/bizflow.svg" width="100%" alt="BizFlow AI portfolio artwork" />
+<img src="./assets/covers/bizflow.png" width="100%" alt="BizFlow AI portfolio artwork" />
 
 **Revenue recovery & retention**
 
@@ -110,7 +110,7 @@ Business automation · AI workflows · Analytics
 
 ### 🧭 Dev Workflow Agent
 
-<img src="./assets/covers/dev-workflow.svg" width="100%" alt="Dev Workflow Agent portfolio artwork" />
+<img src="./assets/covers/dev-workflow.png" width="100%" alt="Dev Workflow Agent portfolio artwork" />
 
 **Developer AI discovery & workflows**
 
@@ -125,7 +125,7 @@ Python · MCP · GitHub Actions · Developer tools
 
 ### 🛡️ URLSentinel
 
-<img src="./assets/covers/urlsentinel.svg" width="100%" alt="URLSentinel portfolio artwork" />
+<img src="./assets/covers/urlsentinel.png" width="100%" alt="URLSentinel portfolio artwork" />
 
 **Security operations R&D**
 
