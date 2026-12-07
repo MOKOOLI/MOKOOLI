@@ -1,74 +1,202 @@
-<div align="center">\n\n<img src="assets/profile-banner.svg" alt="MOKOOLI — AI, Data, Science, Product Building" width="100%" />
+<div align="center">
+
+<img src="assets/profile-banner.svg" alt="MOKOOLI — AI, Data, Science, Product Building" width="100%" />
 
 # Mohsen Koolivand
 
-### AI Product Builder · Data Science · Applied Machine Learning
+### AI Product Builder · Applied Data Science · Scientific Technology
 
-I build practical AI-powered products that connect data, research, and real business workflows.
+**I turn meaningful problems into intelligent products.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-MOKOOLI-181717?style=for-the-badge&logo=github)](https://github.com/MOKOOLI)
-[![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/moh3nko)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mkoolivand14@gmail.com)
+I work across AI, data science, scientific research, health technology, and business automation — shaping product direction and building practical systems with AI-assisted engineering.
+
+<p>
+  <a href="https://github.com/MOKOOLI"><img src="https://img.shields.io/badge/GitHub-MOKOOLI-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://t.me/moh3nko"><img src="https://img.shields.io/badge/Telegram-Connect-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:mkoolivand14@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20DATA-0D9488?style=flat-square" alt="AI and data" />
+  <img src="https://img.shields.io/badge/BUILD-REAL--WORLD%20PRODUCTS-2563EB?style=flat-square" alt="Real-world products" />
+  <img src="https://img.shields.io/badge/MINDSET-RESEARCH%20%7C%20ENGINEERING-7C3AED?style=flat-square" alt="Research and engineering" />
+</p>
 
 </div>
 
 ---
 
-## About
+## The big picture
 
-My work sits at the intersection of **AI, data science, scientific research, and product development**. I focus on identifying meaningful problems, shaping product direction, and turning ideas into usable systems — from data pipelines and intelligence dashboards to workflow automation and deployed web applications.
+I build at the intersection of **intelligence, science, and practical impact**.
 
-I use AI-assisted engineering to accelerate implementation, while focusing on product architecture, requirements, validation, and practical outcomes.
+My work starts with a real problem: fragmented information, complex research workflows, operational inefficiency, security blind spots, or missed business opportunities. I translate that problem into a product direction, define the system, and drive implementation, validation, and deployment.
 
-## Featured products
+I use **AI-assisted engineering** to accelerate software development, while concentrating on product architecture, requirements, integration, quality, and outcomes. I value useful systems over demos that only look impressive.
 
-| Project | What it does |
+> **Curiosity finds the problem. Data explains it. AI helps turn the solution into a product.**
+
+## Explore the product portfolio
+
+A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 Global Health Atlas
+
+**Global health intelligence**
+
+A platform concept for bringing global health information, situational awareness, and decision-support workflows into one place.
+
+[**Open live platform ↗**](https://global-health-nu.vercel.app) · [Repository](https://github.com/MOKOOLI/global-health)
+
+Python / TypeScript · Data intelligence · Health technology
+
+</td>
+<td width="50%" valign="top">
+
+### 🧬 BioAIFlow
+
+**AI-enabled scientific research**
+
+A research workbench and scientific services platform spanning bioinformatics, molecular biology, primer design, qPCR, CRISPR, and computational workflows.
+
+[**Visit BioAIFlow ↗**](https://www.bioaiflow.ir) · [Repository](https://github.com/MOKOOLI/primer-ai)
+
+Python / TypeScript · Bioinformatics · AI
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧫 PCELL
+
+**Cell therapy intelligence**
+
+A global intelligence direction covering cell therapy modalities and their surrounding research and clinical landscape — including CAR-T, TCR-T, NK, MSC, iPSC, and HSC.
+
+[**Open platform ↗**](https://pcell-app.vercel.app/en) · [Repository](https://github.com/MOKOOLI/pcell)
+
+Cell therapy · Clinical intelligence · TypeScript
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ BizFlow AI
+
+**Revenue recovery & retention**
+
+An AI-oriented business workflow product focused on customer retention, revenue recovery, and helping online businesses act on customer signals.
+
+[**Open live app ↗**](https://bizflow-ai-ai-bio1.vercel.app) · [Repository](https://github.com/MOKOOLI/bizflow-ai)
+
+Business automation · AI workflows · Analytics
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 Dev Workflow Agent
+
+**Developer AI discovery & workflows**
+
+A developer-focused project combining CI/deployment failure investigation with a curated discovery layer for AI coding assistants, tools, and practical workflows.
+
+[**Explore repository ↗**](https://github.com/MOKOOLI/dev-workflow-agent)
+
+Python · MCP · GitHub Actions · Developer tools
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ URLSentinel
+
+**Security operations R&D**
+
+A security-focused product direction for URL and threat intelligence, investigation, monitoring, and operational workflows.
+
+Threat intelligence · Security workflows · R&D
+
+</td>
+</tr>
+</table>
+
+### More selected work
+
+| Project | Focus |
 |---|---|
-| [Global Health Atlas](https://github.com/MOKOOLI/global-health) | A global health intelligence platform focused on live information, situational awareness, and decision support. |
-| [BioAIFlow](https://github.com/MOKOOLI/primer-ai) · [bioaiflow.ir](https://www.bioaiflow.ir) | AI-enabled research workflows and scientific services, bringing data analysis and research tools into one platform. |
-| [PCELL](https://github.com/MOKOOLI/pcell) | Cell therapy intelligence covering areas such as CAR-T, TCR-T, NK, MSC, and iPSC. |
-| [BizFlow AI](https://github.com/MOKOOLI/bizflow-ai) · [Live app](https://bizflow-ai-ai-bio1.vercel.app) | Revenue recovery and customer-retention automation for online businesses. |
-| [URLSentinel](https://github.com/MOKOOLI/URLSentinel) | A security operations concept for URL and threat intelligence, monitoring, and investigation workflows. |
-| [E-commerce Revenue & Retention Intelligence](https://github.com/MOKOOLI/ecommerce-revenue-retention-intelligence) | Analytics for customer retention, churn, revenue, and profitability. |
-
-## Areas of focus
-
-- **Applied AI & machine learning** — practical ML workflows, prediction, evaluation, and decision support.
-- **Data intelligence** — analytics, customer behavior, revenue, and operational insights.
-- **Scientific and health technology** — research workflows, cell therapy intelligence, and global health information.
-- **Business automation** — AI-assisted customer engagement, retention, and workflow orchestration.
-- **Product engineering** — turning product requirements into tested, deployed applications.
-
-## Technology
-
-Tools and platforms I work with across projects:
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-
-## Selected data science projects
-
-- [Telecom Customer Churn Prediction](https://github.com/MOKOOLI/telecom-churn-prediction)
-- [Retail Intelligence](https://github.com/MOKOOLI/mokooli-retail-intelligence)
-- [Rare Metabolic Disease Screening](https://github.com/MOKOOLI/rare-metabolic-disease-screening)
-
-## Connect
-
-I'm interested in meaningful collaborations across AI products, applied machine learning, health technology, research infrastructure, and business automation.
-
-- Telegram: [@moh3nko](https://t.me/moh3nko)
-- Email: [mkoolivand14@gmail.com](mailto:mkoolivand14@gmail.com)
+| [PharmaTrace](https://github.com/MOKOOLI/pharmatrace) | Tamper-evident pharmaceutical traceability, counterfeit detection concepts, and alerting workflows |
+| [E-commerce Revenue & Retention Intelligence](https://github.com/MOKOOLI/ecommerce-revenue-retention-intelligence) | Revenue, profitability, churn, and customer-retention analytics |
+| [Retail Intelligence](https://github.com/MOKOOLI/mokooli-retail-intelligence) | End-to-end data analytics and machine-learning workflows |
+| [Telecom Customer Churn Prediction](https://github.com/MOKOOLI/telecom-churn-prediction) | Predictive modeling and customer churn analysis |
+| [Rare Metabolic Disease Screening](https://github.com/MOKOOLI/rare-metabolic-disease-screening) | Data science applied to a healthcare screening problem |
 
 ---
 
+## What I work on
+
+| Domain | Practical focus |
+|---|---|
+| **Applied AI & machine learning** | Predictive workflows, model evaluation, intelligent assistants, and decision support |
+| **Data intelligence** | Data pipelines, analytics, customer behavior, revenue, and operational insight |
+| **Scientific & health technology** | Research infrastructure, bioinformatics workflows, cell therapy, and health information |
+| **Business automation** | Customer engagement, retention, revenue recovery, and workflow orchestration |
+| **Product engineering** | Product architecture, APIs, integrations, testing, CI/CD, and deployment |
+
+## Engineering toolkit
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=111827" alt="Render" />
+</p>
+
+**Across the stack:** Python · SQL · TypeScript · Next.js · PostgreSQL · REST APIs · Git · GitHub Actions · CI/CD · Vercel · Render · AI-assisted development
+
+## Current build themes
+
+- **Intelligence platforms:** turning fragmented information into useful, navigable views.
+- **Developer productivity:** connecting the right AI tools and workflows to real engineering tasks.
+- **Scientific infrastructure:** making complex research and biotechnology workflows more accessible.
+- **Trustworthy automation:** designing systems with validation, traceability, privacy, and human oversight.
+- **Business outcomes:** using data and automation to improve retention and operational performance.
+
+## How I approach building
+
+1. **Understand the problem** — identify the user, workflow, constraints, and meaningful outcome.
+2. **Design the system** — define product scope, architecture, data flow, and integrations.
+3. **Build iteratively** — use AI-assisted engineering to move quickly without treating generated code as automatically correct.
+4. **Validate** — test behavior, inspect evidence, and address failure modes.
+5. **Ship responsibly** — deploy, monitor, document, and improve.
+
+## Let's build something meaningful
+
+I'm open to thoughtful collaboration and conversations around:
+
+- AI products and applied machine learning
+- Scientific software and health technology
+- Data intelligence and decision-support platforms
+- Developer tools and workflow automation
+- Research infrastructure and technology partnerships
+
+<p align="center">
+  <a href="https://t.me/moh3nko"><img src="https://img.shields.io/badge/Message_on_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Message on Telegram" /></a>
+  <a href="mailto:mkoolivand14@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohsen" /></a>
+</p>
+
 <div align="center">
 
-*Building useful things at the intersection of intelligence and impact.*
+**Building useful things at the intersection of intelligence and impact.**
+
+<sub>AI · DATA · SCIENCE · PRODUCTS</sub>
 
 </div>
