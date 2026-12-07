@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">PCELL — Portfolio artwork</title><desc id="d">Original abstract portfolio cover artwork for PCELL, not a screenshot of the live application.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050B16"/><stop offset=".55" stop-color="#0B1C2C"/><stop offset="1" stop-color="#07111D"/></linearGradient>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#59D8FF"/><stop offset="1" stop-color="#56F0B0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#59D8FF" stop-opacity=".24"/><stop offset="1" stop-color="#59D8FF" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#A8D9E5" stroke-opacity=".055"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1200" height="560" rx="28" fill="url(#bg)"/><rect width="1200" height="560" rx="28" fill="url(#grid)"/>
+<ellipse cx="900" cy="270" rx="390" ry="300" fill="url(#halo)"/>
+<circle cx="960" cy="160" r="130" fill="#59D8FF" opacity=".10" filter="url(#blur)"/>
+<path d="M70 95H145" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="215" fill="#F2FAFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="2">PCELL</text>
+<text x="74" y="265" fill="#59D8FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="650" letter-spacing="3">CELL THERAPY INTELLIGENCE</text>
+<text x="74" y="490" fill="#7893A8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="4">MOKOOLI  /  PRODUCT PORTFOLIO</text>
+<g opacity=".95"><g fill="#102A3A" stroke="url(#a)" stroke-width="5"><circle cx="850" cy="235" r="92"/><circle cx="1010" cy="205" r="62"/><circle cx="1000" cy="365" r="78"/><circle cx="800" cy="390" r="52"/></g><g fill="#59D8FF" opacity=".8"><circle cx="850" cy="235" r="27"/><circle cx="1010" cy="205" r="18"/><circle cx="1000" cy="365" r="23"/><circle cx="800" cy="390" r="16"/></g><g fill="none" stroke="#56F0B0" stroke-width="3" opacity=".8"><path d="M850 120V95M960 235H990M1000 285V260M800 330L770 300"/></g></g></svg>
