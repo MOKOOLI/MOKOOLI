@@ -38,7 +38,7 @@ I use **AI-assisted engineering** to accelerate software development, while conc
 
 ## Explore the product portfolio
 
-A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations. Each cover below is original portfolio artwork representing the product direction (not a screenshot of the live application).
+A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations. Each cover below is original portfolio artwork representing the product direction (not a screenshot of the live application). The artwork is served from the repository's raw asset URLs to make image rendering more reliable across GitHub profile views.
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ A selection of products and active builds across health intelligence, scientific
 
 ### 🌍 Global Health Atlas
 
-<img src="assets/covers/global-health.svg" width="100%" alt="Global Health Atlas portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/global-health.svg" width="100%" alt="Global Health Atlas portfolio artwork" />
 
 **Global health intelligence**
 
@@ -61,7 +61,7 @@ Python / TypeScript · Data intelligence · Health technology
 
 ### 🧬 BioAIFlow
 
-<img src="assets/covers/bioaiflow.svg" width="100%" alt="BioAIFlow portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/bioaiflow.svg" width="100%" alt="BioAIFlow portfolio artwork" />
 
 **AI-enabled scientific research**
 
@@ -78,7 +78,7 @@ Python / TypeScript · Bioinformatics · AI
 
 ### 🧫 PCELL
 
-<img src="assets/covers/pcell.svg" width="100%" alt="PCELL portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/pcell.svg" width="100%" alt="PCELL portfolio artwork" />
 
 **Cell therapy intelligence**
 
@@ -93,7 +93,7 @@ Cell therapy · Clinical intelligence · TypeScript
 
 ### ⚡ BizFlow AI
 
-<img src="assets/covers/bizflow.svg" width="100%" alt="BizFlow AI portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/bizflow.svg" width="100%" alt="BizFlow AI portfolio artwork" />
 
 **Revenue recovery & retention**
 
@@ -110,7 +110,7 @@ Business automation · AI workflows · Analytics
 
 ### 🧭 Dev Workflow Agent
 
-<img src="assets/covers/dev-workflow.svg" width="100%" alt="Dev Workflow Agent portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/dev-workflow.svg" width="100%" alt="Dev Workflow Agent portfolio artwork" />
 
 **Developer AI discovery & workflows**
 
@@ -125,7 +125,7 @@ Python · MCP · GitHub Actions · Developer tools
 
 ### 🛡️ URLSentinel
 
-<img src="assets/covers/urlsentinel.svg" width="100%" alt="URLSentinel portfolio artwork" />
+<img src="https://raw.githubusercontent.com/MOKOOLI/MOKOOLI/main/assets/covers/urlsentinel.svg" width="100%" alt="URLSentinel portfolio artwork" />
 
 **Security operations R&D**
 
