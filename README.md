@@ -38,7 +38,7 @@ I use **AI-assisted engineering** to accelerate software development, while conc
 
 ## Explore the product portfolio
 
-A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations. Each cover below is original portfolio artwork representing the product direction (not a screenshot of the live application). The artwork is served from the repository's raw asset URLs to make image rendering more reliable across GitHub profile views.
+A selection of products and active builds across health intelligence, scientific workflows, biotechnology, developer productivity, security, and business operations. Each cover below is original PNG portfolio artwork representing the product direction (not a screenshot of the live application). PNG versions are generated from the source SVG artwork by a GitHub Actions workflow for reliable rendering in GitHub profile views.
 
 <table>
 <tr>
