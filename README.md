@@ -14,7 +14,6 @@ Working across science, health technology, data intelligence, and developer tool
   <a href="https://github.com/MOKOOLI"><img src="https://img.shields.io/badge/GitHub-MOKOOLI-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://t.me/moh3nko"><img src="https://img.shields.io/badge/Telegram-Connect-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:mkoolivand14@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="mailto:fatemengh79@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Additional contact email" /></a>
 </p>
 
 <p>
@@ -206,7 +205,6 @@ I'm open to thoughtful collaboration and conversations around:
 <p align="center">
   <a href="https://t.me/moh3nko"><img src="https://img.shields.io/badge/Message_on_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Message on Telegram" /></a>
   <a href="mailto:mkoolivand14@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohsen" /></a>
-  <a href="mailto:fatemengh79@gmail.com"><img src="https://img.shields.io/badge/Additional_Email-Contact-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Additional contact email" /></a>
 </p>
 
 <div align="center">
