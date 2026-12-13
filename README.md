@@ -46,7 +46,7 @@ A selection of products and active builds across health intelligence, scientific
 
 **Cell therapy intelligence**
 
-A platform exploring the research and clinical landscape of CAR-T, TCR-T, NK, MSC, iPSC, and HSC cell therapies.
+A bilingual cell-therapy intelligence platform connecting clinical-trial registry snapshots, biomedical literature indexes, source-aware company intelligence, and research/industry discovery leads. It distinguishes primary-source records from unverified discovery signals.
 
 [**Open platform ↗**](https://pcell-app.vercel.app/en) · [Repository](https://github.com/MOKOOLI/pcell)
 
@@ -61,7 +61,7 @@ Cell therapy · Clinical intelligence · TypeScript
 
 **AI-enabled scientific research**
 
-A scientific workbench spanning bioinformatics, molecular biology, primer design, qPCR, CRISPR, and computational workflows.
+A browser-based molecular biology and bioinformatics workbench for PCR primer design, RT-qPCR, multiplex PCR, Gibson assembly, CRISPR guide exploration, gene/protein research, and pharmaceutical evidence discovery.
 
 [**Visit BioAIFlow ↗**](https://www.bioaiflow.ir) · [Repository](https://github.com/MOKOOLI/primer-ai)
 
@@ -78,7 +78,7 @@ Python / TypeScript · Bioinformatics · AI
 
 **Global health intelligence**
 
-A platform bringing global health information, situational awareness, and decision-support workflows into one place.
+A bilingual global-health data atlas combining WHO/GBD data workflows, official health-alert feeds, country comparisons, source-labelled indicators, statistical surveillance signals, and reproducible exports. Estimates, synthetic data, and known source limitations are explicitly labelled.
 
 [**Open live platform ↗**](https://global-health-nu.vercel.app) · [Repository](https://github.com/MOKOOLI/global-health)
 
@@ -102,6 +102,18 @@ Python / TypeScript · Data intelligence · Health technology
 | [Rare Metabolic Disease Screening](https://github.com/MOKOOLI/rare-metabolic-disease-screening) | Data science applied to a healthcare screening problem |
 
 ---
+
+
+## Engineering and validation
+
+| Project | Verified engineering scope | Validation and operations |
+|---|---|---|
+| [PCELL](https://github.com/MOKOOLI/pcell) | ClinicalTrials.gov API v2 snapshots and field-level change events; PubMed/Europe PMC discovery; provenance-aware company and investment leads. | [Latest validation workflow](https://github.com/MOKOOLI/pcell/actions/runs/49014306681) passed. Collection is explicitly gated to an isolated Preview database; a scheduled or manual workflow is not treated as proof of successful production ingestion. |
+| [BioAIFlow](https://github.com/MOKOOLI/primer-ai) | Next.js / React / TypeScript frontend, FastAPI backend, and PostgreSQL persistence; research tools for primer design, qPCR, CRISPR, and pharma evidence workflows. | [Latest scheduled Pharma worker run](https://github.com/MOKOOLI/primer-ai/actions/runs/49008406946) succeeded. CI covers backend tests, Python compilation, TypeScript checks, and the frontend production build. |
+| [Global Health Atlas](https://github.com/MOKOOLI/global-health) | Python ETL → PostgreSQL → FastAPI → Next.js; source-aware indicators, country profiles, statistical surveillance, citations, and CSV exports. | [Latest official-alert refresh](https://github.com/MOKOOLI/global-health/actions/runs/49047260364) succeeded. CI runs backend tests plus frontend type-check/build; scheduled data refresh is separate from proof that every external source is complete or current. |
+
+The links above point to repository evidence and individual workflow runs. They describe implementation and automation status, not independent certification or a guarantee of data completeness.
+
 
 ## What I work on
 
