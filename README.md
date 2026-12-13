@@ -40,17 +40,17 @@ A selection of products and active builds across health intelligence, scientific
 <tr>
 <td width="50%" valign="top">
 
-### 🌍 Global Health Atlas
+### 🧫 PCELL
 
-<img src="./assets/covers/global-health.png" width="100%" alt="Global Health Atlas portfolio artwork" />
+<img src="./assets/covers/pcell.png" width="100%" alt="PCELL portfolio artwork" />
 
-**Global health intelligence**
+**Cell therapy intelligence**
 
-A platform concept for bringing global health information, situational awareness, and decision-support workflows into one place.
+A platform exploring the research and clinical landscape of CAR-T, TCR-T, NK, MSC, iPSC, and HSC cell therapies.
 
-[**Open live platform ↗**](https://global-health-nu.vercel.app) · [Repository](https://github.com/MOKOOLI/global-health)
+[**Open platform ↗**](https://pcell-app.vercel.app/en) · [Repository](https://github.com/MOKOOLI/pcell)
 
-Python / TypeScript · Data intelligence · Health technology
+Cell therapy · Clinical intelligence · TypeScript
 
 </td>
 <td width="50%" valign="top">
@@ -61,7 +61,7 @@ Python / TypeScript · Data intelligence · Health technology
 
 **AI-enabled scientific research**
 
-A research workbench and scientific services platform spanning bioinformatics, molecular biology, primer design, qPCR, CRISPR, and computational workflows.
+A scientific workbench spanning bioinformatics, molecular biology, primer design, qPCR, CRISPR, and computational workflows.
 
 [**Visit BioAIFlow ↗**](https://www.bioaiflow.ir) · [Repository](https://github.com/MOKOOLI/primer-ai)
 
@@ -70,64 +70,19 @@ Python / TypeScript · Bioinformatics · AI
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🧫 PCELL
+### 🌍 Global Health Atlas
 
-<img src="./assets/covers/pcell.png" width="100%" alt="PCELL portfolio artwork" />
+<img src="./assets/covers/global-health.png" width="100%" alt="Global Health Atlas portfolio artwork" />
 
-**Cell therapy intelligence**
+**Global health intelligence**
 
-A global intelligence direction covering cell therapy modalities and their surrounding research and clinical landscape — including CAR-T, TCR-T, NK, MSC, iPSC, and HSC.
+A platform bringing global health information, situational awareness, and decision-support workflows into one place.
 
-[**Open platform ↗**](https://pcell-app.vercel.app/en) · [Repository](https://github.com/MOKOOLI/pcell)
+[**Open live platform ↗**](https://global-health-nu.vercel.app) · [Repository](https://github.com/MOKOOLI/global-health)
 
-Cell therapy · Clinical intelligence · TypeScript
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ BizFlow AI
-
-<img src="./assets/covers/bizflow.png" width="100%" alt="BizFlow AI portfolio artwork" />
-
-**Revenue recovery & retention**
-
-An AI-oriented business workflow product focused on customer retention, revenue recovery, and helping online businesses act on customer signals.
-
-[**Open live app ↗**](https://bizflow-ai-ai-bio1.vercel.app) · [Repository](https://github.com/MOKOOLI/bizflow-ai)
-
-Business automation · AI workflows · Analytics
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 Dev Workflow Agent
-
-<img src="./assets/covers/dev-workflow.png" width="100%" alt="Dev Workflow Agent portfolio artwork" />
-
-**Developer AI discovery & workflows**
-
-A developer-focused project combining CI/deployment failure investigation with a curated discovery layer for AI coding assistants, tools, and practical workflows.
-
-[**Explore repository ↗**](https://github.com/MOKOOLI/dev-workflow-agent)
-
-Python · MCP · GitHub Actions · Developer tools
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ URLSentinel
-
-<img src="./assets/covers/urlsentinel.png" width="100%" alt="URLSentinel portfolio artwork" />
-
-**Security operations R&D**
-
-A security-focused product direction for URL and threat intelligence, investigation, monitoring, and operational workflows.
-
-Threat intelligence · Security workflows · R&D
+Python / TypeScript · Data intelligence · Health technology
 
 </td>
 </tr>
@@ -137,7 +92,10 @@ Threat intelligence · Security workflows · R&D
 
 | Project | Focus |
 |---|---|
-| [PharmaTrace](https://github.com/MOKOOLI/pharmatrace) | Tamper-evident pharmaceutical traceability, counterfeit detection concepts, and alerting workflows |
+| [BizFlow AI](https://github.com/MOKOOLI/bizflow-ai) | AI-oriented customer retention, revenue recovery, and business workflows |
+| [Dev Workflow Agent](https://github.com/MOKOOLI/dev-workflow-agent) | CI/deployment investigation and discovery workflows for AI developer tools |
+| [URLSentinel](https://github.com/MOKOOLI/URLSentinel) | URL and threat intelligence, investigation, and security operations R&D |
+| [PharmaTrace](https://github.com/MOKOOLI/pharmatrace) | Pharmaceutical traceability, counterfeit-detection concepts, and alerting workflows |
 | [E-commerce Revenue & Retention Intelligence](https://github.com/MOKOOLI/ecommerce-revenue-retention-intelligence) | Revenue, profitability, churn, and customer-retention analytics |
 | [Retail Intelligence](https://github.com/MOKOOLI/mokooli-retail-intelligence) | End-to-end data analytics and machine-learning workflows |
 | [Telecom Customer Churn Prediction](https://github.com/MOKOOLI/telecom-churn-prediction) | Predictive modeling and customer churn analysis |
