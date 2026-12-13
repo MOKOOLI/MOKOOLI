@@ -6,9 +6,9 @@
 
 ### AI Product Builder · Applied Data Science · Scientific Technology
 
-**I turn meaningful problems into intelligent products.**
+**I turn real-world problems into useful AI-powered products.**
 
-I work across AI, data science, scientific research, health technology, and business automation — shaping product direction and building practical systems with AI-assisted engineering.
+Working across science, health technology, data intelligence, and developer tools — from product direction and system design to validation and deployment.
 
 <p>
   <a href="https://github.com/MOKOOLI"><img src="https://img.shields.io/badge/GitHub-MOKOOLI-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -26,15 +26,11 @@ I work across AI, data science, scientific research, health technology, and busi
 
 ---
 
-## The big picture
+## What I build
 
-I build at the intersection of **intelligence, science, and practical impact**.
+I focus on products that solve practical problems: making complex research easier to navigate, turning data into better decisions, improving business workflows, and helping developers work more effectively.
 
-My work starts with a real problem: fragmented information, complex research workflows, operational inefficiency, security blind spots, or missed business opportunities. I translate that problem into a product direction, define the system, and drive implementation, validation, and deployment.
-
-I use **AI-assisted engineering** to accelerate software development, while concentrating on product architecture, requirements, integration, quality, and outcomes. I value useful systems over demos that only look impressive.
-
-> **Curiosity finds the problem. Data explains it. AI helps turn the solution into a product.**
+My approach combines product thinking, system design, AI-assisted engineering, and careful validation. **Useful, reliable products matter more than impressive demos.**
 
 ## Explore the product portfolio
 
